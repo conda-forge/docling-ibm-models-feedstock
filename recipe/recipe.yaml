@@ -1,6 +1,6 @@
 context:
   name: docling-ibm-models
-  version: "4.0.5"
+  version: "4.0.6"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/docling_ibm_models-${{ version }}.tar.gz
-  sha256: 7fbeb513e2a8d59b03e799711d90ab2f7821c8c07b7415bf5a61542d50b31bed
+  sha256: 899c8377ca8e6b559e618511e145d040f8c6688256567326582235610bc4619c
 
 build:
   number: 0
