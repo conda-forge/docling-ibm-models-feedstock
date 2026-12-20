@@ -7,5 +7,5 @@ conda_build:
 conda_forge_output_validation: true
 conda_install_tool: pixi
 bot:
-  inspection: update-grayskull
+  inspection: update
   automerge: true
